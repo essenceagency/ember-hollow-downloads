@@ -48,6 +48,7 @@
     <a class="btn" href="https://github.com/essenceagency/ember-hollow-downloads/releases/latest/download/EmberHollow-Launcher-mac.zip">Download for Mac<small>macOS 12 or newer, Apple Silicon or Intel</small></a>
   </div>
   <p class="free">Free to play. No account and no sign-up. Early test version, updated often.</p>
+  <p class="free" style="font-size:13px;margin-top:6px">The game sends anonymous play stats and crash reports to help fix bugs. You can turn this off in Settings.</p>
 </header>
 <main>
   <h2>Last Broadcast</h2>
@@ -69,5 +70,22 @@
   </div>
 </main>
 <footer>Ember Hollow is an independent game in early development. Thank you for testing it.</footer>
+<script>
+// Counts visits and download clicks for the developer's private stats page. No cookies, nothing stored on your device.
+(function () {
+  var url = 'https://hqstaff.playemberhollow.com/api/v1/hit';
+  function send(data) {
+    try {
+      var body = JSON.stringify(data);
+      if (navigator.sendBeacon) navigator.sendBeacon(url, new Blob([body], { type: 'text/plain' }));
+      else fetch(url, { method: 'POST', body: body, keepalive: true, mode: 'no-cors' });
+    } catch (e) {}
+  }
+  send({ e: 'visit', ref: document.referrer });
+  document.querySelectorAll('a[href*="/releases/latest/download/"]').forEach(function (a) {
+    a.addEventListener('click', function () { send({ e: 'click', os: /mac/i.test(a.href) ? 'mac' : 'windows' }); });
+  });
+})();
+</script>
 </body>
 </html>
