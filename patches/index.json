@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.0.10",
+    "date": "2026-12-13",
+    "title": "Your Own Two Hands",
+    "summary": "The arms you see in first person now belong to the survivor you play as, in your chosen outfit and skin tone, and lobby weapons sit properly in your survivor's hand.",
+    "hero": "assets/art/patch-notes-banner.webp",
+    "url": "patch-notes/v0.0.10/"
+  },
+  {
     "version": "0.0.9",
     "date": "2026-12-13",
     "title": "Squad, Forge & Signal",

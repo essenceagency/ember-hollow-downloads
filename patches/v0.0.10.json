@@ -1,0 +1,40 @@
+{
+  "version": "0.0.10",
+  "date": "2026-12-13",
+  "title": "Your Own Two Hands",
+  "summary": "The arms you see in first person now belong to the survivor you play as, in your chosen outfit and skin tone, and lobby weapons sit properly in your survivor's hand.",
+  "hero": "assets/art/patch-notes-banner.webp",
+  "minLauncher": "1.0.0",
+  "discord": {
+    "ping": "@Survivors"
+  },
+  "coopBreaking": true,
+  "sections": [
+    {
+      "kind": "new",
+      "items": [
+        "First-person arms now match your survivor: their own sleeves, coat, gloves or bare skin, in the outfit and skin tone you picked in the Survivor tab.",
+        "Your survivor's hands grip every weapon, from pistols and long guns to melee weapons and Dead Drop specials, and follow every kick, swing and reload."
+      ]
+    },
+    {
+      "kind": "changed",
+      "items": [
+        "Sewn sleeve patches now sit on your survivor's forearm in first person, shaped to that survivor's sleeve."
+      ]
+    },
+    {
+      "kind": "fixed",
+      "items": [
+        "Fixed the sidearm floating beside your survivor's hand on the lobby stage: it now sits in the grip, muzzle down."
+      ]
+    },
+    {
+      "kind": "known",
+      "items": [
+        "All co-op players need v0.0.10 to join each other.",
+        "The Mac build is unsigned and has yet to be verified on Mac hardware."
+      ]
+    }
+  ]
+}
