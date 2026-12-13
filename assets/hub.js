@@ -55,9 +55,10 @@ function showInvite() {
   if (code && /^[A-Za-z0-9]{4,12}$/.test(code)) {
     get('invite-message').textContent = 'Your squad invited you to a lobby. Open the launcher or enter this code in-game: ' + code.toUpperCase();
     open.href = 'emberhollow://join/' + code.toUpperCase();
-  } else if (handle && /^[A-Za-z0-9_]{3,16}-\d{4}$/.test(handle)) {
-    get('invite-message').textContent = `Add ${handle.replace('-', '#')} as a friend in the launcher.`;
-    open.href = 'emberhollow://friend/' + handle;
+  } else if (handle && (/^[A-Za-z0-9_]{3,16}$/.test(handle) || /^[A-Za-z0-9_]{3,16}-\d{4}$/.test(handle))) {
+    const clean = handle.replace(/-\d{4}$/, '');
+    get('invite-message').textContent = `Add ${clean} as a friend in the launcher.`;
+    open.href = 'emberhollow://friend/' + clean;
   } else {
     if (!/\/f\/?$/.test(location.pathname) && !/\/f\/index\.html$/.test(location.pathname)) {
       get('invite-message').textContent = 'This invite could not be found. Ask your squad for a fresh invite or a join code.';
