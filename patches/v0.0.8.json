@@ -1,0 +1,39 @@
+{
+  "version": "0.0.8",
+  "date": "2026-12-12",
+  "title": "The Seamstress Bench",
+  "summary": "Sew perk patches onto your sleeve, build family sets, and watch your weapon charms swing as you move.",
+  "hero": "assets/art/patch-notes-banner.webp",
+  "minLauncher": "1.0.0",
+  "discord": {
+    "ping": "@Survivors"
+  },
+  "coopBreaking": true,
+  "sections": [
+    {
+      "kind": "new",
+      "items": [
+        "Visit the Seamstress Bench in Relay Hut Seven to buy and equip one of 27 patches across the Grit, Iron, Kin and Shadow families.",
+        "Wear patches from the same family to activate set bonuses. Your squad can see your sleeve patches in co-op."
+      ]
+    },
+    {
+      "kind": "changed",
+      "items": [
+        "Weapon charms now swing with movement, recoil and turns."
+      ]
+    },
+    {
+      "kind": "fixed",
+      "items": [
+        "Fixed Seamstress Bench patch effect issues and Relay Hut Seven scene initialization."
+      ]
+    },
+    {
+      "kind": "known",
+      "items": [
+        "The Mac build is unsigned and has yet to be verified on Mac hardware."
+      ]
+    }
+  ]
+}

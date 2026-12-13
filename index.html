@@ -3,73 +3,112 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ember Hollow | Free zombie survival for 1 to 4 players</title>
-<meta name="description" content="Ember Hollow is a free co-op zombie survival game. Hold Relay Hut Seven, keep the transmitter alive and mind the noise you make. Download for Windows and Mac.">
-<meta property="og:title" content="Ember Hollow">
-<meta property="og:description" content="Free co-op zombie survival for 1 to 4 players. Download for Windows and Mac.">
-<meta property="og:image" content="https://playemberhollow.com/share.jpg">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.png">
-<style>
-  :root { --ink:#f1e6d6; --dim:#b9a892; --ember:#f08a3c; --ember-hot:#ffb265; --soot:#120c0a; --panel:#1d1411; --line:#3a2a22; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--soot); color:var(--ink); font:17px/1.6 Georgia, "Times New Roman", serif; }
-  a { color:var(--ember-hot); }
-  .hero { min-height:92vh; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; text-align:center;
-          padding:24px 20px 56px; background:linear-gradient(180deg, rgba(18,12,10,.15) 0%, rgba(18,12,10,.35) 45%, var(--soot) 100%), url(hero.jpg) center/cover no-repeat; }
-  h1 { font-size:clamp(46px, 9vw, 104px); letter-spacing:.14em; margin:0; font-weight:700; text-transform:uppercase;
-       text-shadow:0 3px 0 #3a1608, 0 0 34px rgba(240,138,60,.55); }
-  .tag { font-size:clamp(17px, 2.4vw, 23px); color:var(--ink); max-width:720px; margin:14px auto 30px; text-shadow:0 2px 10px #000; }
-  .buttons { display:flex; flex-wrap:wrap; gap:16px; justify-content:center; }
-  .btn { display:inline-block; min-width:250px; padding:16px 26px; border:2px solid var(--ember); border-radius:6px; background:linear-gradient(180deg,#c9581d,#8f3610);
-         color:#fff4e6; text-decoration:none; font:700 19px/1.25 "Trebuchet MS", Verdana, sans-serif; letter-spacing:.04em; box-shadow:0 6px 0 #4a1c08, 0 12px 26px rgba(0,0,0,.5); }
-  .btn small { display:block; font-weight:400; font-size:13px; letter-spacing:0; opacity:.9; margin-top:3px; }
-  .btn:hover, .btn:focus { background:linear-gradient(180deg,#e06a26,#a64214); transform:translateY(-1px); }
-  .btn:active { transform:translateY(4px); box-shadow:0 2px 0 #4a1c08; }
-  .free { margin-top:20px; color:var(--dim); font-size:15px; text-shadow:0 2px 8px #000; }
-  main { max-width:980px; margin:0 auto; padding:10px 20px 70px; }
-  h2 { font-size:28px; letter-spacing:.08em; text-transform:uppercase; color:var(--ember-hot); margin:54px 0 14px; }
-  .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(270px, 1fr)); gap:18px; }
-  .card { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:20px 22px; }
-  .card h3 { margin:0 0 8px; font-size:20px; color:var(--ink); }
-  .card p, .card li { color:var(--dim); margin:0 0 8px; }
-  ol, ul { padding-left:22px; margin:0; }
-  .note { border-left:3px solid var(--ember); padding:2px 0 2px 16px; color:var(--dim); margin-top:18px; }
-  footer { border-top:1px solid var(--line); text-align:center; color:var(--dim); font-size:14px; padding:26px 20px 40px; }
-</style>
+<title>Free Co-op Survival | Ember Hollow</title>
+<meta name="description" content="Hold Relay Hut Seven against the dead in Ember Hollow, a free survival game for one to four players.">
+<meta property="og:title" content="Free Co-op Survival | Ember Hollow">
+<meta property="og:image" content="https://playemberhollow.com/assets/art/website-hero-wide.webp">
+<link rel="icon" href="./assets/art/emblem-tower.webp">
+<link rel="stylesheet" href="./assets/hub.css">
 </head>
 <body>
-<header class="hero">
-  <h1>Ember Hollow</h1>
-  <p class="tag">The dead walk the valley and one radio hut still has power. Hold it with up to three friends, keep the transmitter alive, and remember that every gunshot calls more of them.</p>
-  <div class="buttons">
-    <a class="btn" href="https://github.com/essenceagency/ember-hollow-downloads/releases/latest/download/EmberHollow-Launcher.zip">Download for Windows<small>Windows 10 or 11, 64-bit</small></a>
-    <a class="btn" href="https://github.com/essenceagency/ember-hollow-downloads/releases/latest/download/EmberHollow-Launcher-mac.zip">Download for Mac<small>macOS 12 or newer, Apple Silicon or Intel</small></a>
-  </div>
-  <p class="free">Free to play. No account and no sign-up. Early test version, updated often.</p>
-  <p class="free" style="font-size:13px;margin-top:6px">The game sends anonymous play stats and crash reports to help fix bugs. You can turn this off in Settings.</p>
-</header>
-<main>
-  <h2>Last Broadcast</h2>
-  <div class="cards">
-    <div class="card"><h3>Hold Relay Hut Seven</h3><p>Waves of the dead come for the transmitter. If it goes silent, the run is over. Board the windows, repair between waves and see how long the signal lasts.</p></div>
-    <div class="card"><h3>Noise matters</h3><p>Guns are strong and loud, and loud makes the next wave bigger. Pipes, knives and the crossbow keep things quiet. Choose when it is worth being heard.</p></div>
-    <div class="card"><h3>1 to 4 players</h3><p>Play alone or share a join code with friends, on Windows and Mac together. A teammate who goes down can still shoot, and can be pulled back up.</p></div>
-  </div>
+<a class="skip" href="#content">Skip to content</a>
 
-  <h2>How to install</h2>
-  <div class="cards">
-    <div class="card"><h3>Windows</h3>
-      <ol><li>Download and unzip the launcher.</li><li>Run <b>EmberHollowLauncher.exe</b>.</li><li>It fetches the game, about 310 MB, and keeps it up to date. Press Play.</li></ol>
-      <p class="note">Windows may say it protected your PC, because this is a small free game that is not registered with Microsoft. Choose More info, then Run anyway.</p></div>
-    <div class="card"><h3>Mac</h3>
-      <ol><li>Download and unzip the launcher.</li><li>Open <b>Ember Hollow Launcher</b>.</li><li>It fetches the game, about 320 MB, and keeps it up to date. Press Play.</li></ol>
-      <p class="note">The first time, macOS blocks it because the game is not registered with Apple. Open System Settings, go to Privacy &amp; Security, and press Open Anyway. You only do this once.</p></div>
-    <div class="card"><h3>Just the game files</h3><p>Prefer no launcher? The plain zips for every version are on the <a href="https://github.com/essenceagency/ember-hollow-downloads/releases/latest">downloads page</a>. Unzip and run the game. You will need to fetch updates yourself.</p></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./">
+      <span class="brand-mark"><img src="./assets/art/emblem-tower.webp" width="28" height="28" alt=""></span>
+      <span class="brand-name">EMBER <em>HOLLOW</em></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="./patch-notes/">Patch Notes</a>
+      <a href="./field-guide/">Field Guide</a>
+      <a href="./download/">Download</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/essenceagency/ember-hollow-downloads/releases/latest/download/EmberHollow-Launcher.zip">Download Free</a>
+  </div>
+</header>
+
+<main id="content">
+  <section class="hero">
+    <img class="hero-art" src="./assets/art/website-hero-wide.webp" alt="">
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <canvas class="ember-fx" aria-hidden="true"></canvas>
+    <div class="wrap hero-inner">
+      <div class="chips">
+        <span class="chip hot">Relay Hut Seven</span>
+        <span class="chip">1–4 Co-op Survival</span>
+        <span class="chip mint">Free · No Account</span>
+      </div>
+      <h1>Ember <span>Hollow</span></h1>
+      <p class="lede">The dead walk the valley. One radio hut still has power. Hold the ridge with your squad, forge glowing upgrades, and keep the signal alive.</p>
+      <div class="actions">
+        <a class="button" href="https://github.com/essenceagency/ember-hollow-downloads/releases/latest/download/EmberHollow-Launcher.zip">Download for Windows</a>
+        <a class="button secondary" href="https://github.com/essenceagency/ember-hollow-downloads/releases/latest/download/EmberHollow-Launcher-mac.zip">Download for Mac</a>
+      </div>
+      <p class="promise">Free to play · Auto-updating launcher · Direct game ZIPs available</p>
+
+      <div class="stat-strip" aria-label="Game highlights">
+        <div><strong>1–4</strong><span>Co-op Squad</span></div>
+        <div><strong>22+</strong><span>Weapons &amp; Wonders</span></div>
+        <div><strong>27</strong><span>Sleeve Patches</span></div>
+        <div><strong>$0</strong><span>No Account Needed</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap home-content">
+    <section class="pulse" aria-labelledby="pulse-heading">
+      <h2 id="pulse-heading">
+        <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+        Live Valley Pulse
+      </h2>
+      <p id="pulse-status" aria-live="polite">The valley is quiet. Be the first light tonight.</p>
+    </section>
+
+    <div class="bento-grid">
+      <article class="card media-tile featured">
+        <div class="tile-art">
+          <img src="assets/art/patch-notes-banner.webp" alt="A survivor wielding the Signal Caster beside the glowing Ember Forge" loading="lazy">
+          <span class="tile-pill">Latest Dispatch</span>
+        </div>
+        <div class="tile-body">
+          <!-- latest-patch:start -->
+<p class="eyebrow" id="patch-version">Latest update · v0.0.9</p><h2 id="patch-title">Squad, Forge &amp; Signal</h2>
+<p id="patch-summary">Assemble your squad in Relay Hut Seven, upgrade weapons at the Ember Forge, roll the Dead Drop Crate for six new special weapons, and test the new friends &amp; launcher ecosystem.</p><a id="patch-link" href="patch-notes/v0.0.9/">Read patch notes <span aria-hidden="true">→</span></a>
+<!-- latest-patch:end -->
+        </div>
+      </article>
+
+      <section class="card media-tile guide">
+        <div class="tile-art">
+          <img src="assets/art/lobby-backdrop-4p.webp" alt="Four survivors celebrating around an open glowing Dead-Drop Crate" loading="lazy">
+          <span class="tile-pill mint">Field Guide</span>
+        </div>
+        <div class="tile-body">
+          <p class="eyebrow">Survive the Night</p>
+          <h2>Keep the transmitter alive.</h2>
+          <p>Board the windows, pull wonder weapons from the Dead-Drop Crate, revive your squad, and pick your loud shots carefully.</p>
+          <a class="tile-link" href="field-guide/">Read the Field Guide <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </div>
+
+    <section class="card download-banner">
+      <div>
+        <p class="eyebrow">Official Launcher · Windows &amp; Mac</p>
+        <h2>Ready to hold Relay Hut Seven?</h2>
+        <p>Auto-updates, SHA-256 verified installs, optional friend lists with 1-click lobby join, and full Classic ZIP fallbacks.</p>
+      </div>
+      <div class="actions">
+        <a class="button" href="./download/">All Download Options</a>
+        <a class="button secondary" href="./patch-notes/">All Patch Notes</a>
+      </div>
+    </section>
   </div>
 </main>
-<footer>Ember Hollow is an independent game in early development. Thank you for testing it.</footer>
+
+<footer class="wrap site-footer">Ember Hollow · Free to play. No account required.</footer>
+<script src="./assets/hub.js" defer></script>
 <script>
 // Counts visits and download clicks for the developer's private stats page. No cookies, nothing stored on your device.
 (function () {

@@ -1,0 +1,18 @@
+[
+  {
+    "version": "0.0.9",
+    "date": "2026-12-13",
+    "title": "Squad, Forge & Signal",
+    "summary": "Assemble your squad in Relay Hut Seven, upgrade weapons at the Ember Forge, roll the Dead Drop Crate for six new special weapons, and test the new friends & launcher ecosystem.",
+    "hero": "assets/art/patch-notes-banner.webp",
+    "url": "patch-notes/v0.0.9/"
+  },
+  {
+    "version": "0.0.8",
+    "date": "2026-12-12",
+    "title": "The Seamstress Bench",
+    "summary": "Sew perk patches onto your sleeve, build family sets, and watch your weapon charms swing as you move.",
+    "hero": "assets/art/patch-notes-banner.webp",
+    "url": "patch-notes/v0.0.8/"
+  }
+]

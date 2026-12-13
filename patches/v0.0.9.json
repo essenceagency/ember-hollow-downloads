@@ -1,0 +1,38 @@
+{
+  "version": "0.0.9",
+  "date": "2026-12-13",
+  "title": "Squad, Forge & Signal",
+  "summary": "Assemble your squad in Relay Hut Seven, upgrade weapons at the Ember Forge, roll the Dead Drop Crate for six new special weapons, and test the new friends & launcher ecosystem.",
+  "hero": "assets/art/patch-notes-banner.webp",
+  "minLauncher": "1.0.0",
+  "discord": {
+    "ping": "@Survivors"
+  },
+  "coopBreaking": true,
+  "sections": [
+    {
+      "kind": "new",
+      "items": [
+        "3D Squad Lobby: see your survivors together in Relay Hut Seven before starting a run.",
+        "Ember Forge station: upgrade any weapon across three tiers with glowing forge visuals, audio layers, and boosted performance.",
+        "Dead Drop Crate station: roll for six new salvage specials including the Signal Caster, Salvage Chainsaw, Industrial Flamethrower, Heavy LMG, Signal Flare Gun, and Nailgun, and share drops with your squad.",
+        "Optional accounts, Friends Hub, and one-click Join Friend presence wired into the launcher and game (--join CODE)."
+      ]
+    },
+    {
+      "kind": "fixed",
+      "items": [
+        "Fixed inverted/see-through normals across all weapon and attachment models.",
+        "Fixed upstairs windows (South, East, West) so every weapon and throwable shoots cleanly through them while keeping players safely inside.",
+        "Tuned aim-down-sights alignment and added custom audio for all six Dead Drop Crate special weapons."
+      ]
+    },
+    {
+      "kind": "known",
+      "items": [
+        "All co-op players need v0.0.9 to join each other.",
+        "The Mac build is unsigned and has yet to be verified on Mac hardware."
+      ]
+    }
+  ]
+}
