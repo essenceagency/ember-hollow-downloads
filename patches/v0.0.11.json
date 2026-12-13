@@ -1,0 +1,41 @@
+{
+  "version": "0.0.11",
+  "date": "2026-12-13",
+  "title": "Friends List & Left-Side Patches",
+  "summary": "See everyone you've friended right inside the game's Friends tab with live lobby status and 1-click Join, and worn patches now stack cleanly down the left side of your screen instead of on your arm.",
+  "hero": "assets/art/patch-notes-banner.webp",
+  "minLauncher": "1.0.0",
+  "discord": {
+    "ping": "@Survivors"
+  },
+  "coopBreaking": true,
+  "sections": [
+    {
+      "kind": "new",
+      "items": [
+        "In-game Friends List: sign in with your Ember Hollow username or Discord in the hub's Friends tab to add friends, see everyone you've friended, accept or decline requests, and jump into open lobbies in one click.",
+        "Live status badges on your friends list show who is in an open lobby, which wave a squad is on, who is at the menu, and quick + Add buttons for recent squadmates."
+      ]
+    },
+    {
+      "kind": "changed",
+      "items": [
+        "Worn patches no longer sit on your first-person arm; they now stack vertically down the left side of the screen with soft drop shadows and family-thread glow when a 2-piece or 3-piece set is active."
+      ]
+    },
+    {
+      "kind": "fixed",
+      "items": [
+        "Fixed arm patches squeezing or overlapping when wearing three or more patches on the survivor forearm.",
+        "Fixed launcher ticket redemption and open-lobby presence syncing so hosted lobbies with Friends Can Join set to Open reliably appear as joinable."
+      ]
+    },
+    {
+      "kind": "known",
+      "items": [
+        "All co-op players need v0.0.11 to join each other.",
+        "The Mac build is unsigned and has yet to be verified on Mac hardware."
+      ]
+    }
+  ]
+}
