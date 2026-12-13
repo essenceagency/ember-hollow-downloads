@@ -238,3 +238,10 @@ details p { margin-block: .45rem 0; }
 @media (prefers-reduced-motion: reduce) {
   .eq i, .tile-art img { animation: none !important; transition: none !important; }
 }
+.button.discord {
+  background: linear-gradient(135deg, #5865f2, #4752c4);
+  border-color: rgba(140, 155, 255, 0.55);
+  color: #fff;
+  box-shadow: 0 10px 28px rgba(88, 101, 242, 0.34);
+}
+.button.discord:hover { filter: brightness(1.1); box-shadow: 0 14px 32px rgba(88, 101, 242, 0.48); }
