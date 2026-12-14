@@ -1,0 +1,49 @@
+{
+  "version": "0.0.12",
+  "date": "2026-12-13",
+  "title": "Party Invites & Smoother Sign-In",
+  "summary": "Invite friends and recent squadmates straight into your party from the game, see invites in the game and the launcher, stay signed in when you start from the launcher, and link Discord and username accounts without ending up with two.",
+  "hero": "assets/art/patch-notes-banner.webp",
+  "minLauncher": "1.0.0",
+  "discord": {
+    "ping": "@Survivors"
+  },
+  "coopBreaking": true,
+  "sections": [
+    {
+      "kind": "new",
+      "items": [
+        "Party invites: press Invite on an online friend or anyone you've recently played with. If you aren't in a party yet, one opens for you and the invite goes out as soon as it's ready.",
+        "Incoming invites pop up on every menu screen with Join and Ignore, and also show in the launcher with Join lobby or Update & Join.",
+        "Recently Played With: the Friends tab now lists the signed-in survivors you've shared a party with, with Invite, + Add and Accept buttons.",
+        "Signing in to the launcher now signs you in to the game too when you press Play there.",
+        "Signing in with Discord for the first time lets you pick your own username, or link the Ember Hollow account you already have instead of making a second one.",
+        "Link Discord from the game's Friends tab, and add a password to a Discord-only account so you can also sign in with your username."
+      ]
+    },
+    {
+      "kind": "changed",
+      "items": [
+        "Adding someone who already sent you a friend request now accepts it.",
+        "Linking a Discord that belongs to a Discord-only account moves that account's friends into the one you're signed in to.",
+        "Your friends list, requests and invites refresh in the background while you're in the menus."
+      ]
+    },
+    {
+      "kind": "fixed",
+      "items": [
+        "Fixed signing in to the game with a username and password when the account has no Discord linked: it stopped after Contacting account service.",
+        "Fixed the Accept, Join, Add Friend and Remove confirm buttons on the in-game friends list not responding to clicks.",
+        "Fixed the friends list sometimes showing an old request after you accepted it."
+      ]
+    },
+    {
+      "kind": "known",
+      "items": [
+        "All co-op players need v0.0.12 to join each other.",
+        "Recently Played With fills in from your next co-op games; both players need to be signed in.",
+        "The Mac build is unsigned and has yet to be verified on Mac hardware."
+      ]
+    }
+  ]
+}

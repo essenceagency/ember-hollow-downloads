@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.0.12",
+    "date": "2026-12-13",
+    "title": "Party Invites & Smoother Sign-In",
+    "summary": "Invite friends and recent squadmates straight into your party from the game, see invites in the game and the launcher, stay signed in when you start from the launcher, and link Discord and username accounts without ending up with two.",
+    "hero": "assets/art/patch-notes-banner.webp",
+    "url": "patch-notes/v0.0.12/"
+  },
+  {
     "version": "0.0.11",
     "date": "2026-12-13",
     "title": "Friends List & Left-Side Patches",
