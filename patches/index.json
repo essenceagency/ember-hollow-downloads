@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.0.13",
+    "date": "2026-12-15",
+    "title": "Pine Hollow: Day Into Night",
+    "summary": "Relay Hut Seven now stands in a pine forest that turns from a golden afternoon to a moonlit night as the waves climb, with a blood moon from wave 10, glowing eyes in the dark, and floodlights you can buy.",
+    "hero": "assets/art/patch-notes-banner.webp",
+    "url": "patch-notes/v0.0.13/"
+  },
+  {
     "version": "0.0.12",
     "date": "2026-12-13",
     "title": "Party Invites & Smoother Sign-In",

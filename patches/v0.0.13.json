@@ -1,0 +1,49 @@
+{
+  "version": "0.0.13",
+  "date": "2026-12-15",
+  "title": "Pine Hollow: Day Into Night",
+  "summary": "Relay Hut Seven now stands in a pine forest that turns from a golden afternoon to a moonlit night as the waves climb, with a blood moon from wave 10, glowing eyes in the dark, and floodlights you can buy.",
+  "hero": "assets/art/patch-notes-banner.webp",
+  "minLauncher": "1.0.0",
+  "discord": {
+    "ping": "@Survivors"
+  },
+  "coopBreaking": true,
+  "sections": [
+    {
+      "kind": "new",
+      "items": [
+        "Pine Hollow: the yard now sits in a deep pine forest, with mossy granite, long grass, stumps and fallen logs out past the rock ring.",
+        "Day into night: every run starts on a golden afternoon. Each wave brings the dark a step closer, through sunset and the blue hour to a moonlit night from wave 5. The light changes during the breather, never mid-fight.",
+        "Blood moon: from wave 10 the moon rises red, the fog turns crimson and the dead are tougher and quicker. They pay 50% more scrip.",
+        "Floodlight generator: start the old diesel generator by the hut (750 scrip) and four floodlight poles light up the yard for 3 waves. When it runs dry at the start of a wave, someone has to go out and refuel it (250 scrip). It's loud, so the dead nearby hear it.",
+        "The dead's eyes glow ember-orange after dark, so you can see a pack coming through the trees before you can make out their bodies. Under the blood moon they burn red.",
+        "The forest moves and lives: the pines and grass sway in the wind, fireflies drift out at sunset, mist creeps across the ground at night, moonbeams slant down through the trees and moths circle the hut's lamps.",
+        "Forest sounds that follow the time of day: birdsong in the afternoon, the first crickets at sunset, crickets and the odd owl at night, and a far-off howl as night falls.",
+        "Landmarks past the rocks: an old fire lookout tower on the ridge, a burnt-out cabin with a campfire still burning, and an abandoned truck.",
+        "The red warning light on the radio mast now glows, so you can find the hut from anywhere at night."
+      ]
+    },
+    {
+      "kind": "changed",
+      "items": [
+        "The yard is bigger: the fence line and everything past it sit 3 m further out, and the dead come in from 12 spawn points.",
+        "The old prop light towers and generator are gone, replaced by the working floodlights.",
+        "Better frame rate at the hut: a hidden camera that drew the whole map a second time every frame has been removed."
+      ]
+    },
+    {
+      "kind": "fixed",
+      "items": [
+        "Fixed gaps in the fence where pieces of scenery had gone missing."
+      ]
+    },
+    {
+      "kind": "known",
+      "items": [
+        "All co-op players need v0.0.13 to join each other.",
+        "The Mac build is unsigned and has yet to be verified on Mac hardware."
+      ]
+    }
+  ]
+}
