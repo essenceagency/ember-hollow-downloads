@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.0.14",
+    "date": "2026-12-18",
+    "title": "Lock and Load",
+    "summary": "22 new guns with their own shots and real reload animations, wall buys on the yard walls, a brand new HUD, nine Relay Token power-ups and a three-line Supply Line switchboard for calling in crates.",
+    "hero": "assets/art/patch-notes-banner.webp",
+    "url": "patch-notes/v0.0.14/"
+  },
+  {
     "version": "0.0.13",
     "date": "2026-12-15",
     "title": "Pine Hollow: Day Into Night",

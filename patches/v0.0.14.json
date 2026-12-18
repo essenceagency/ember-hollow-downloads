@@ -1,0 +1,64 @@
+{
+  "version": "0.0.14",
+  "date": "2026-12-18",
+  "title": "Lock and Load",
+  "summary": "22 new guns with their own shots and real reload animations, wall buys on the yard walls, a brand new HUD, nine Relay Token power-ups and a three-line Supply Line switchboard for calling in crates.",
+  "hero": "assets/art/patch-notes-banner.webp",
+  "minLauncher": "1.0.0",
+  "discord": {
+    "ping": "@Survivors"
+  },
+  "coopBreaking": true,
+  "sections": [
+    {
+      "kind": "new",
+      "items": [
+        "22 new guns: Duty .45, Service Pistol, Hand Cannon, Ranch Revolver, Snub Revolver, Stub AK, Classic AK, Long-Mag AK, Folding AK, Patrol Carbine, Tactical Carbine, Bullpup, Hunter's Rifle, Precision Rifle, Long Rifle, Bipod Rifle, Folding SMG, Grip SMG, Long-Mag SMG, Stock SMG, Field Pump and Breacher. Each one levels up, takes attachments, camos and charms in the Locker, and has its own Ember Forged name.",
+        "Wall buys: the shotgun, assault rifle, spiked bat and hatchet hang on open walls around the yard with a chalk outline, their name and their price. Walk up and buy.",
+        "Real reload animations: mags drop out and the off hand brings the fresh one, slides and bolts slam home, the revolver swings open and sheds its brass, and shells go into the pump gun one at a time. The crossbow string is hauled back and a fresh bolt laid in.",
+        "Every gun sounds like itself: each shot is built for that gun, from the snappy SMGs up to the booming rifles, and every reload has its own mechanical clicks and clunks, heavier on the bigger guns.",
+        "Sniper rifles reload only the rounds you fired, so topping up one round is quick.",
+        "A new HUD: a cleaner tactical layout with chalk-and-timber touches and new lettering.",
+        "Relay Tokens: power-ups are now brass and enamel badges that drift towards nearby players and flip and burst when picked up. Timed tokens show their face on the HUD with a ring of dial ticks that drains as it runs out.",
+        "Five new tokens: Ember Rounds (your hits set the dead alight and the fire jumps between them), Hush (your noise draws nothing and Callers go quiet), Second Wind (downed players get up and everyone is healed), Dead Air (from wave 5, every walking dead drops) and Open Line (a free, silent supply call).",
+        "Bloodied tokens: on blood moon waves and from the Brute, tokens come as iron octagons that are 50% stronger.",
+        "Token Tins: sealed tins you carry and open with X when you need them. If you go down, the tin drops where you fell.",
+        "The Supply Line: the wall phone opens a switchboard with three lines. Rations (from wave 1) lands close to the hut, Armoury (from wave 3) out in the yard, and Red Flare (from wave 8) at the forest edge, where the dead rush the flare. One call per wave, and louder lines draw more of the dead.",
+        "Supply crates come down on coloured chutes with smoke (the Red Flare crate strobes at night). Hold E to lever the lid: ammo and Munyun for everyone, then one pick each from real items laid in the straw: guns, Token Tins, meds, throwables, generator fuel, lamp parts and more.",
+        "Now and then a Red Flare crate snags in a pine. The marker says SNAGGED · SHOOT THE STRAP: shoot it down."
+      ]
+    },
+    {
+      "kind": "changed",
+      "items": [
+        "Loadouts start with the Duty .45 or Service Pistol as your sidearm and the Knife or Machete as your melee.",
+        "The Dead-Drop Crate now holds the crossbow and the new guns. The older guns are retired for now; your levels, camos and charms on them are kept.",
+        "The flamethrower, nailgun, flare gun, heavy LMG, chainsaw and Signal Caster are out of the crate until they get new models.",
+        "The old weapon racks are gone, replaced by the wall buys.",
+        "Power-ups drop more fairly: Callers drop more often, a drop is guaranteed after a long dry spell, and more can be out at once from wave 10.",
+        "Opened supply crates stay for a full minute so everyone has time to pick.",
+        "Every kill now pays 50 Munyun, and a headshot kill pays 75. Shells pay 50% more, Fresh and Callers 25% less, and blood moon waves pay 25% more (down from 50%).",
+        "Killing the Brute pays 1,500 Munyun the first time it comes, then 2,500, 3,500 and so on, 1,000 more each time it returns.",
+        "The Dead-Drop Crate now costs 950 Munyun.",
+        "The Ember Forge now costs 3,500 for Tier I, 7,000 for Tier II and 14,000 for Tier III.",
+        "Scrip is now called Munyun, and the Munyun count on the HUD is bigger."
+      ]
+    },
+    {
+      "kind": "fixed",
+      "items": [
+        "Scoping in on a sniper no longer shows your hand through the scope.",
+        "Players who join mid-game now see a supply crate that is already falling, waiting or open."
+      ]
+    },
+    {
+      "kind": "known",
+      "items": [
+        "All co-op players need v0.0.14 to join each other.",
+        "Reload animations show on your own gun only; teammates don't see each other's reloads yet.",
+        "Some of the new guns look very dark while lying in a supply crate.",
+        "The Mac build is unsigned and has yet to be verified on Mac hardware."
+      ]
+    }
+  ]
+}
